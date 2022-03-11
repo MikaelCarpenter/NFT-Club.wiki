@@ -31,7 +31,7 @@ _Picking a cooler name is priority #1 !!!_
 - If subscription has expired they will have the ability to re-sub
 - Uses OEmbeds so when we share the link it turns into a card
 
-# User Hub
+# Subscriber Hub
 - A page a user can go to to access all the Creator's that they subscibe to
 - Links to each Creator's landing page
 
