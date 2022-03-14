@@ -8,7 +8,7 @@ _Picking a cooler name is priority #1 !!!_
   - if user is a creator => route them to their creator hub
   - if user is subscribed to any creators => take them to a user hub
   - if user is neither => show them the option to become a Creator
-- Uses OEmbeds so when we share the link it turns into a card
+- Uses `head` meta tags so when we share the link it gets turned into a card
 
 # Creator Form Page
 - Shows a form to fill out information that is used for the endpoints that create a Creator and their Benefits
@@ -29,7 +29,7 @@ _Picking a cooler name is priority #1 !!!_
 - If subscribed already, the page will show the benefits they have access to (or a feed if we would prefer to build that)
 - If not subscribed, they will have the ability to do so (doesn't auto renew)
 - If subscription has expired they will have the ability to re-sub
-- Uses OEmbeds so when we share the link it turns into a card
+- Uses `head` meta tags so when we share the link it gets turned into a card
 
 # Subscriber Hub
 - A page a user can go to to access all the Creator's that they subscibe to
