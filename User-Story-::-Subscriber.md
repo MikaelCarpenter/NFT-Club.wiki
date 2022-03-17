@@ -18,7 +18,7 @@ expire_timestamp: ISOstring
 
 ## A Subscriber should be able to:
 - [x] Connect their wallet on our Home page
-- [ ] Once we see that they have subscriptions, we will route them to their Subscriber Hub
+- [x] Once we see that they have subscriptions, we will route them to their Subscriber Hub
 - [ ] On their hub, they should see each of their subscriptions, the active/expired status, and link to each Creator they're subscribed to
 - [ ] On a Creator Landing Page, they can connect their wallet
 - [ ] If their sub is expired, can re-sub
