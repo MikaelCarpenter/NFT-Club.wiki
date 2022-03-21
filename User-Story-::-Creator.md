@@ -37,8 +37,8 @@ _The names and character limits are just suggestions, you can use whatever_ 😄
 - [ ] Expose an RPC that allows updating of Benefit accounts
 
 ## A Creator should be able to:    
-- [] Connect their wallet if they try accessing their hub without being connected    
-- [] View the number of subscribers, monthly revenue, list of Benefits, Creator account name, and Creator account description
-- [] Edit their list of Benefits, Creator account name, and Creator account description
-- [] Navigate to their feed where they can make posts to update their subscribers
-- [] Navigate to view other pages of Creators they are subscribed to
+- [ ] Connect their wallet if they try accessing their hub without being connected    
+- [ ] View the number of subscribers, monthly revenue, list of Benefits, Creator account name, and Creator account description
+- [ ] Edit their list of Benefits, Creator account name, and Creator account description
+- [ ] Navigate to their feed where they can make posts to update their subscribers
+- [ ] Navigate to view other pages of Creators they are subscribed to
